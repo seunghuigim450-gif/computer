@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열려요. 사이트를 고치면 VERSION 숫자를 올리세요.
-const VERSION = 'code-drill-v2';
+const VERSION = 'code-drill-v3';
 const FILES = ['./', './index.html', './manifest.json', './icon-180.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
